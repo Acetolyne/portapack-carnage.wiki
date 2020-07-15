@@ -1,6 +1,7 @@
 ## User guide
 
 ### Legal/Disclaimer
+[Legal and Diclaimer information](https://github.com/Acetolyne/portapack-carnage/wiki/Legal-Disclaimer)
 
 ### General use
 
