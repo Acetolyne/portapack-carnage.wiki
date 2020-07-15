@@ -1,0 +1,3 @@
+As there will be many changes to the UI, we are not going to take the time to create end user documentation at this time as we will need to recreate it after the UI changes are implemented. If you need to know about general usage of the portapack you can look at the Mayhem documentation in their wiki.
+
+We are prioritizing development documentation until the new UI is pushed live at which point we will focus on end user documentation. 
