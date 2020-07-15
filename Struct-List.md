@@ -1,149 +1,149 @@
-struct RXRF_1_Type
-struct RXRF_2_Type
-struct LPF_1_Type
-struct LPF_2_Type
-struct LPF_3_VGA_1_Type
-struct VGA_2_Type
-struct VGA_3_RX_TOP_Type
-struct TEMP_SENSE_Type
-struct RX_TOP_RX_BIAS_Type
-struct RX_TOP_Type
-struct TX_TOP_1_Type
-struct TX_TOP_2_Type
-struct HPFSM_1_Type
-struct HPFSM_2_Type
-struct HPFSM_3_Type
-struct HPFSM_4_Type
-struct SPI_EN_Type
-struct SYN_FR_DIV_1_Type
-struct SYN_FR_DIV_2_Type
-struct SYN_INT_DIV_Type
-struct SYN_CFG_1_Type
-struct SYN_CFG_2_Type
-struct VAS_CFG_Type
-struct LO_MISC_Type
-struct XTAL_CFG_Type
-struct VCO_CFG_Type
-struct LO_GEN_Type
-struct PA_DRV_PA_DAC_Type
-struct PA_DAC_Type
-struct TX_GAIN_Type
-struct TX_LO_IQ_Type
-struct TX_DC_CORR_Type
-struct Register_Type
-struct RegisterMap
-struct LF_Type
-struct XO_Type
-struct CAL_TIME_Type
-struct VCO_CTRL_Type
-struct CT_CAL1_Type
-struct CT_CAL2_Type
-struct PLL_CAL1_Type
-struct PLL_CAL2_Type
-struct VCO_AUTO_Type
-struct PLL_CTRL_Type
-struct PLL_BIAS_Type
-struct MIX_CONT_Type
-struct P1_FREQ1_Type
-struct P1_FREQ2_Type
-struct P1_FREQ3_Type
-struct P2_FREQ1_Type
-struct P2_FREQ2_Type
-struct P2_FREQ3_Type
-struct FN_CTRL_Type
-struct EXT_MOD_Type
-struct FMOD_Type
-struct SDI_CTRL_Type
-struct GPO_Type
-struct T_VCO_Type
-struct IQMOD1_Type
-struct IQMOD2_Type
-struct IQMOD3_Type
-struct IQMOD4_Type
-struct T_CTRL_Type
-struct DEV_CTRL_Type
-struct TEST_Type
-struct READBACK_0000_Type
-struct READBACK_0001_Type
-struct READBACK_0010_Type
-struct READBACK_0011_Type
-struct READBACK_0100_Type
-struct READBACK_0101_Type
-struct READBACK_0110_Type
-struct READBACK_0111_Type
-struct Register_Type
-struct RegisterMap
-struct ReadbackType
-struct SynthConfig
-struct ClockControl
-struct Inputs
-struct PLL
-struct MultisynthFractional
-struct MultisynthInteger
-struct modem_def_t
-struct bht_city
-struct RDS_flags
-struct RDSGroup
-struct encoder_def_t
-struct de_bruijn
-struct Config
-struct Stats
-struct fmt_pcm_t
-struct data_t
-struct header_t
-struct tags_t
-struct fmt_pcm_t
-struct data_t
-struct header_t
-struct AMConfig
-struct NBFMConfig
-struct WFMConfig
-struct Samples
-struct Frame
-struct Metrics
-struct DigitizerPoint
-struct Calibration
-struct HandWriting
-struct HandWritingLetter
-struct HandWritingMatch
-struct Config
-struct serial_format_t
-struct BasebandCapture
-struct filesystem_error
-struct path
-struct space_info
-struct directory_entry : public FILINFO
-struct Impl
-struct FATTimestamp
-struct Result
-struct MenuItem
-struct TabDef
-struct GridItem
-struct freqman_entry
-struct AircraftRecentEntry
-struct AISPosition
-struct AISRecentEntry
-struct remote_layout_t
-struct antenna_entry
-struct script_line
-struct SearchRecentEntry
-struct slice_t
-struct fileman_entry
-struct file_assoc_t
-struct RegistersWidgetConfig
-struct credits_t
-struct voice_t
-struct wav_file_list_t
-struct TPMSRecentEntry
-struct scan_list_t
-struct SetDateTimeModel
-struct SetFrequencyCorrectionModel
-struct moduleinfo_t{
-struct ERTKey
-struct ERTRecentEntry
-struct ymreg_t
-struct credits_t
-struct remote_layout_t
-struct Configuration
-struct Signal
-struct CallbackEntry
+* struct RXRF_1_Type
+* struct RXRF_2_Type
+* struct LPF_1_Type
+* struct LPF_2_Type
+* struct LPF_3_VGA_1_Type
+* struct VGA_2_Type
+* struct VGA_3_RX_TOP_Type
+* struct TEMP_SENSE_Type
+* struct RX_TOP_RX_BIAS_Type
+* struct RX_TOP_Type
+* struct TX_TOP_1_Type
+* struct TX_TOP_2_Type
+* struct HPFSM_1_Type
+* struct HPFSM_2_Type
+* struct HPFSM_3_Type
+* struct HPFSM_4_Type
+* struct SPI_EN_Type
+* struct SYN_FR_DIV_1_Type
+* struct SYN_FR_DIV_2_Type
+* struct SYN_INT_DIV_Type
+* struct SYN_CFG_1_Type
+* struct SYN_CFG_2_Type
+* struct VAS_CFG_Type
+* struct LO_MISC_Type
+* struct XTAL_CFG_Type
+* struct VCO_CFG_Type
+* struct LO_GEN_Type
+* struct PA_DRV_PA_DAC_Type
+* struct PA_DAC_Type
+* struct TX_GAIN_Type
+* struct TX_LO_IQ_Type
+* struct TX_DC_CORR_Type
+* struct Register_Type
+* struct RegisterMap
+* struct LF_Type
+* struct XO_Type
+* struct CAL_TIME_Type
+* struct VCO_CTRL_Type
+* struct CT_CAL1_Type
+* struct CT_CAL2_Type
+* struct PLL_CAL1_Type
+* struct PLL_CAL2_Type
+* struct VCO_AUTO_Type
+* struct PLL_CTRL_Type
+* struct PLL_BIAS_Type
+* struct MIX_CONT_Type
+* struct P1_FREQ1_Type
+* struct P1_FREQ2_Type
+* struct P1_FREQ3_Type
+* struct P2_FREQ1_Type
+* struct P2_FREQ2_Type
+* struct P2_FREQ3_Type
+* struct FN_CTRL_Type
+* struct EXT_MOD_Type
+* struct FMOD_Type
+* struct SDI_CTRL_Type
+* struct GPO_Type
+* struct T_VCO_Type
+* struct IQMOD1_Type
+* struct IQMOD2_Type
+* struct IQMOD3_Type
+* struct IQMOD4_Type
+* struct T_CTRL_Type
+* struct DEV_CTRL_Type
+* struct TEST_Type
+* struct READBACK_0000_Type
+* struct READBACK_0001_Type
+* struct READBACK_0010_Type
+* struct READBACK_0011_Type
+* struct READBACK_0100_Type
+* struct READBACK_0101_Type
+* struct READBACK_0110_Type
+* struct READBACK_0111_Type
+* struct Register_Type
+* struct RegisterMap
+* struct ReadbackType
+* struct SynthConfig
+* struct ClockControl
+* struct Inputs
+* struct PLL
+* struct MultisynthFractional
+* struct MultisynthInteger
+* struct modem_def_t
+* struct bht_city
+* struct RDS_flags
+* struct RDSGroup
+* struct encoder_def_t
+* struct de_bruijn
+* struct Config
+* struct Stats
+* struct fmt_pcm_t
+* struct data_t
+* struct header_t
+* struct tags_t
+* struct fmt_pcm_t
+* struct data_t
+* struct header_t
+* struct AMConfig
+* struct NBFMConfig
+* struct WFMConfig
+* struct Samples
+* struct Frame
+* struct Metrics
+* struct DigitizerPoint
+* struct Calibration
+* struct HandWriting
+* struct HandWritingLetter
+* struct HandWritingMatch
+* struct Config
+* struct serial_format_t
+* struct BasebandCapture
+* struct filesystem_error
+* struct path
+* struct space_info
+* struct directory_entry : public FILINFO
+* struct Impl
+* struct FATTimestamp
+* struct Result
+* struct MenuItem
+* struct TabDef
+* struct GridItem
+* struct freqman_entry
+* struct AircraftRecentEntry
+* struct AISPosition
+* struct AISRecentEntry
+* struct remote_layout_t
+* struct antenna_entry
+* struct script_line
+* struct SearchRecentEntry
+* struct slice_t
+* struct fileman_entry
+* struct file_assoc_t
+* struct RegistersWidgetConfig
+* struct credits_t
+* struct voice_t
+* struct wav_file_list_t
+* struct TPMSRecentEntry
+* struct scan_list_t
+* struct SetDateTimeModel
+* struct SetFrequencyCorrectionModel
+* struct moduleinfo_t{
+* struct ERTKey
+* struct ERTRecentEntry
+* struct ymreg_t
+* struct credits_t
+* struct remote_layout_t
+* struct Configuration
+* struct Signal
+* struct CallbackEntry
