@@ -12,7 +12,7 @@
 ***
 
 ## Development Guide
-### Structs
+### Classes/Methods
 [Structs List](https://github.com/Acetolyne/portapack-carnage/wiki/Struct-List)
 * [flags_t](https://github.com/Acetolyne/portapack-carnage/wiki/struct-flags_t)
 * [Color](https://github.com/Acetolyne/portapack-carnage/wiki/struct-Color)
