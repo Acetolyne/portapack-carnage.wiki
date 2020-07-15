@@ -4,6 +4,7 @@
 [Legal and Diclaimer information](https://github.com/Acetolyne/portapack-carnage/wiki/Legal-Disclaimer)
 
 ### General use
+[General Usage Notes](https://github.com/Acetolyne/portapack-carnage/wiki/General-Use)
 
 ### Apps
 
