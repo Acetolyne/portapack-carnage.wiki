@@ -1,4 +1,4 @@
-When you need to define a color to fill a space you need to use the Color Struct(todo add link to struct definition)
+When you need to define a color to fill a space you need to use the [Color struct](https://github.com/Acetolyne/portapack-carnage/wiki/struct-Color)
 
 It is defined as in the example below
 
