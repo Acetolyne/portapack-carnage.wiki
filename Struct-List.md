@@ -259,9 +259,9 @@
 * struct SFS
 * struct CTRL
 * struct RTC : public RTCTime
-* struct Color
-* struct ColorRGB888
-* struct Point
+* ~~struct Color~~
+* ~~struct ColorRGB888~~
+* ~~struct Point~~
 * struct Size
 * struct Rect
 * struct Bitmap
