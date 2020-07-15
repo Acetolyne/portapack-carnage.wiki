@@ -280,7 +280,7 @@
 * struct Reset
 * struct Register_Type
 * struct RegisterMap
-* struct flags_t
+~~* struct flags_t~~
 * struct Label
 * struct POCSAGState
 * struct Timestamp
