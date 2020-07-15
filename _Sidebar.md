@@ -1,5 +1,10 @@
 ## User guide
 
+### Legal/Disclaimer
+
+### General use
+
+### Apps
 
 
 ***
@@ -14,6 +19,5 @@
 ### Images
 * [Creating Images](https://github.com/Acetolyne/portapack-carnage/wiki/Creating-Images)
 
-### Apps
-
 ### Unorganized documents
+* [Defining colors](https://github.com/Acetolyne/portapack-carnage/wiki/Defining-Colors)
