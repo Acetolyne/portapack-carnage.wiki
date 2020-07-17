@@ -3,7 +3,10 @@
 ### Legal/Disclaimer
 [Legal and Diclaimer information](https://github.com/Acetolyne/portapack-carnage/wiki/Legal-Disclaimer)
 
-### General use
+### Hardware Mods
+[RF shield](https://github.com/Acetolyne/portapack-carnage/wiki/RF-shield)
+
+### General software use
 [General Usage Notes](https://github.com/Acetolyne/portapack-carnage/wiki/General-Use)
 
 ### Apps
