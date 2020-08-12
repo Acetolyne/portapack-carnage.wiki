@@ -17,7 +17,7 @@
 
 ## Development Guide
 ### API documentation
-* [General](http://www.portapack-carnage.com/index.html)
+* [API Guide(Externally hosted)](http://www.portapack-carnage.com/index.html)
 
 ### Images
 * [Creating Images](https://github.com/Acetolyne/portapack-carnage/wiki/Creating-Images)
