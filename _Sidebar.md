@@ -9,6 +9,9 @@
 ### General software use
 [General Usage Notes](https://github.com/Acetolyne/portapack-carnage/wiki/General-Use)
 
+### Compiling from source
+[Compiling on Linux](https://github.com/Acetolyne/portapack-carnage/wiki/Compiling-from-source)
+
 ### Apps
 * [GPS-SIM](https://github.com/Acetolyne/portapack-carnage/wiki/GPS-SIM)
 
