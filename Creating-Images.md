@@ -2,7 +2,7 @@
 
 ## Creating a splash Screen
 
-Prerequisites: Some form of linux command line such as WSL or a bash/sh prompt A graphics program such as GIMP (Gnu Image Manipulation Program) xxd (available from your packet manager, in Debian-based systems sudo apt install xxd)
+Prerequisites: Some form of linux command line such as WSL or a bash/sh prompt A graphics program such as GIMP (Gnu Image Manipulation Program) xxd (available from your package manager, in Debian-based systems sudo apt install xxd)
 
 Create (or load) an image
 
