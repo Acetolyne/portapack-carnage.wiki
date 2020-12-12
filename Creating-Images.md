@@ -64,6 +64,8 @@ Copy the new splash screen to here
 
 Finally, rebuild the source and flash the HackRF One and PortaPack.
 
+## Converting images already created
+
 Someone asked whether it would be possible to just load a .PNG or .JPG image into the device.
 
 A quick solution to this would be to use the ImageMagick convert function which would take an image, resize it to fit the screen and change the filetype to a 4 bit RLE .BMP image in one step, meaning you just create a suitable image, save it as a .JPG or .PNG (or whatever type you prefer).
